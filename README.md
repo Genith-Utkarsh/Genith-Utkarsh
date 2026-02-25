@@ -33,7 +33,7 @@
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,nodejs,express,react,cpp,git,github,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,nodejs,express,react,cpp,git,github,linux, ws" />
 </p>
 
 
