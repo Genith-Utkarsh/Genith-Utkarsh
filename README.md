@@ -1,4 +1,4 @@
-<h1 align="center">0xLynx09</h1>
+<h1 align="center">0xUtkarsh</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&center=true&vCenter=true&width=435&lines=Shadow+Monarch+in+Code+Form;Web3+%7C+Cybersec+%7C+Open+Source;Rise+until+Victory+is+Mine+!" />
@@ -6,7 +6,7 @@
 
 ---
 
-### 👋 Hi, I'm @Genith-Utkarsh
+### 👋 Hi, I'm Utkarsh
 
 - 🌱 Currently learning **Web3**, **Cybersecurity**, and **Open Source**
 - 💡 Working on personal project: `Hacking | JIO`
@@ -33,7 +33,7 @@
 ### 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,nodejs,express,react,cpp,git,github,linux, ws" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,nodejs,express,react,cpp,git,github,linux,ws" />
 </p>
 
 
