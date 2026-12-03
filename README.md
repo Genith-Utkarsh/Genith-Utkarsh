@@ -1,129 +1,184 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;!-- Header Banner --&gt;
-&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:312e81,100:6366f1&amp;height=210&amp;section=header&amp;text=Utkarsh&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Solo%20Leveling%20%E2%80%A2%20Building%20Onchain%20%26%20Systems&amp;descAlignY=62&amp;descSize=18&amp;animation=fadeIn&quot; width=&quot;100%&quot; alt=&quot;Utkarsh Header Banner&quot; /&gt;
+<!-- CYBERPUNK / SOLO LEVELING ANIMATED HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,35:3b0764,70:7c3aed,100:06b6d4&height=230&section=header&text=UTKARSH&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=SOLO%20LEVELING%20%20//%20%20ONCHAIN%20%20//%20%20SYSTEMS&descAlignY=62&descSize=16&animation=twinkling" width="100%" alt="Utkarsh Header" />
 
-&lt;!-- Animated Tagline --&gt;
-&lt;a href=&quot;https://github.com/Genith-Utkarsh&quot;&gt;
-  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3200&amp;pause=1000&amp;color=818CF8&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Solo+Leveling+%2F%2F+onchain;Learning+Rust+in+public+%E2%80%94+daily+proof+of+work;Shipping+Web3+protocols%2C+full-stack+apps+%26+dev+tools&quot; alt=&quot;Typing SVG&quot; /&gt;
-&lt;/a&gt;
+<!-- ANIMATED TERMINAL TYPING -->
+<a href="https://github.com/Genith-Utkarsh">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=%3E+initializing+shadow_monarch.rs+...;%3E+shipping+onchain+protocols+%26+full-stack+apps;%3E+learning+Rust+in+public+%E2%80%94+daily+proof+of+work;%3E+status%3A+Solo+Leveling+%40+Genith-Utkarsh" alt="Typing SVG" />
+</a>
 
-&lt;br /&gt;
+<br />
 
-&lt;!-- Profile &amp; Social Badges --&gt;
-&lt;p&gt;
-  &lt;a href=&quot;https://github.com/Genith-Utkarsh&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/github/followers/Genith-Utkarsh?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;label=Followers&amp;labelColor=0d1117&amp;color=6366f1&quot; alt=&quot;GitHub Followers&quot; /&gt;
-  &lt;/a&gt;
-  &lt;img src=&quot;https://komarev.com/ghpvc/?username=Genith-Utkarsh&amp;label=Profile+Views&amp;color=6366f1&amp;style=for-the-badge&quot; alt=&quot;Profile Views&quot; /&gt;
-  &lt;a href=&quot;https://x.com/[your-x-handle]&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/X-Follow-0d1117?style=for-the-badge&amp;logo=x&amp;logoColor=white&amp;color=312e81&quot; alt=&quot;X Profile&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://linkedin.com/in/[your-linkedin-handle]&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white&amp;color=312e81&quot; alt=&quot;LinkedIn Profile&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;mailto:[your-email@example.com]&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Email-Say_Hi-0d1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;color=312e81&quot; alt=&quot;Email&quot; /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<!-- NEON ACTION BADGES -->
+<p>
+<a href="https://github.com/Genith-Utkarsh">
+<img src="https://img.shields.io/github/followers/Genith-Utkarsh?style=for-the-badge&logo=github&logoColor=22d3ee&label=FOLLOWERS&labelColor=090d16&color=7c3aed" alt="Followers" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=Genith-Utkarsh&label=PROFILE+VIEWS&color=06b6d4&style=for-the-badge&base=100" alt="Profile Views" />
+<a href="https://x.com/\[your-x-handle\]">
+<img src="https://img.shields.io/badge/X-FOLLOW-090d16?style=for-the-badge&logo=x&logoColor=22d3ee&color=1e1b4b" alt="X" />
+</a>
+<a href="https://linkedin.com/in/\[your-linkedin-handle\]">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-090d16?style=for-the-badge&logo=linkedin&logoColor=22d3ee&color=1e1b4b" alt="LinkedIn" />
+</a>
+<a href="mailto:\[your-email@example.com\]">
+<img src="https://img.shields.io/badge/EMAIL-PING_ME-090d16?style=for-the-badge&logo=gmail&logoColor=22d3ee&color=1e1b4b" alt="Email" />
+</a>
+</p>
 
-&lt;/div&gt;
+</div>
 
----
+<!-- BENTO DASHBOARD: SYSTEM STATUS + LIVE STATS -->
+<table>
+<tr>
+<td width="52%" valign="top">
 
-## About Me
+### `[ SYSTEM // STATUS WINDOW ]`
 
-```rust
-struct Developer<'a> {
-    name: &'a str,
-    handle: &'a str,
-    location: &'a str,
-    status: &'a str,
-    currently_leveling: &'a [&'a str],
-    building: &'a [&'a str],
+```
+pub struct ShadowDev<'a> {
+    pub player: &'a str,
+    pub guild: &'a str,
+    pub realm: &'a str,
+    pub main_quest: &'a str,
+    pub active_skills: &'a [&'a str],
 }
 
-const UTKARSH: Developer = Developer {
-    name: "Utkarsh",
-    handle: "@Genith-Utkarsh",
-    location: "onchain",
-    status: "Solo Leveling",
-    currently_leveling: &["Rust", "React", "Smart Contracts"],
-    building: &["Web3 Protocols", "Full-Stack Apps", "Network & Dev Tools"],
+pub const PLAYER: ShadowDev = ShadowDev {
+    player: "Utkarsh (@Genith-Utkarsh)",
+    guild: "Independent Builder",
+    realm: "onchain",
+    main_quest: "Solo Leveling",
+    active_skills: &[
+        "Rust (Daily Proof-of-Work)",
+        "Web3 / Algorand & Solana",
+        "TypeScript + React",
+        "Systems & Network Tooling",
+    ],
 };
+
 ```
 
-- **Daily Rust Proof-of-Work:** Working through *The Rust Programming Language* and pushing daily code to [Genith-Utkarsh/Rust](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FRust).
-- **Onchain Builder:** Building Web3 financial apps, escrow protocols, and blockchain tooling across Algorand and Solana.
-- **Full-Stack & Systems:** Shipping TypeScript/React web apps, browser extensions, AI utilities, and C++/Python networking tools.
-- **Continuous Learning:** Completed INSEAD's *Blockchain Revolution in Financial Services* specialization and constantly shipping hands-on projects.
+* **Daily Rust Grind:** Working through *The Rust Programming Language* with daily commits to [**Genith-Utkarsh/Rust**](https://www.google.com/search?q=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Dhttps%253A%252F%252Fgithub.com%252FGenith-Utkarsh%252FRust)
 
----
+* **Onchain Architecture:** Building decentralized escrow protocols & Algorand financial super-apps
 
-## Tech Stack
+* **Certified:** INSEAD *Blockchain Revolution in Financial Services*
 
-&lt;div align=&quot;center&quot;&gt;
+</td>
+<td width="48%" valign="middle" align="center">
 
-### Languages
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Rust-0d1117?style=for-the-badge&amp;logo=rust&amp;logoColor=DEA584&quot; alt=&quot;Rust&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6&quot; alt=&quot;TypeScript&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E&quot; alt=&quot;JavaScript&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Python-0d1117?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB&quot; alt=&quot;Python&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/C++-0d1117?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=00599C&quot; alt=&quot;C++&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Dart-0d1117?style=for-the-badge&amp;logo=dart&amp;logoColor=0175C2&quot; alt=&quot;Dart&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&amp;logo=html5&amp;logoColor=E34F26&quot; alt=&quot;HTML5&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&amp;logo=css3&amp;logoColor=1572B6&quot; alt=&quot;CSS3&quot; /&gt;
-&lt;/p&gt;
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Genith-Utkarsh&show_icons=true&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=e2e8f0&ring_color=22d3ee" alt="GitHub Stats" />
 
-### Web3, Frameworks & Tools
-&lt;p&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/React-0d1117?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB&quot; alt=&quot;React&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Algorand-0d1117?style=for-the-badge&amp;logo=algorand&amp;logoColor=FFFFFF&quot; alt=&quot;Algorand&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Solana-0d1117?style=for-the-badge&amp;logo=solana&amp;logoColor=9945FF&quot; alt=&quot;Solana&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=F38020&quot; alt=&quot;Cloudflare&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&amp;logo=linux&amp;logoColor=FCC624&quot; alt=&quot;Linux&quot; /&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/Git-0d1117?style=for-the-badge&amp;logo=git&amp;logoColor=F05032&quot; alt=&quot;Git&quot; /&gt;
-&lt;/p&gt;
+<br />
 
-&lt;/div&gt;
+<img width="100%" src="https://streak-stats.demolab.com/?user=Genith-Utkarsh&theme=synthwave&hide_border=true&background=090d16&ring=a855f7&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
 
----
+</td>
+</tr>
+</table>
 
-## Featured Projects
+<!-- TECH ARSENAL WITH SKILLICONS -->
+<div align="center">
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[AlgoConnect](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FAlgoConnect)** | UPI-style financial super-app built for the Algorand blockchain | `TypeScript` `Algorand` |
-| **[web3-escrow-protocol](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2Fweb3-escrow-protocol)** | Decentralized escrow protocol built for onchain settlement | `TypeScript` `Web3` |
-| **[Rust](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FRust)** | Daily proof-of-work Rust learning repository and exercises | `Rust` |
-| **[Copico](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FCopico)** | `Alt + C` productivity alternative with AI integration for instant answers | `JavaScript` `AI` |
-| **[Pigget](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FPigget)** | Minimalist personal budgeting app designed for tracking everyday expenses | `TypeScript` |
-| **[Bug-Host-Scanner](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FBug-Host-Scanner)** | Fast network utility for scanning and testing bug hosts | `C++` |
-| **[Solana\_hunter](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FSolana_hunter)** | Clean, interactive roadmap website for Solana builders | `JavaScript` `Solana` |
-| **[TgFileToLinkBot](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FGenith-Utkarsh%2FTgFileToLinkBot)** | Telegram bot that converts files into direct streaming and download links | `Python` |
+### `[ ARSENAL // TECH STACK ]`
 
----
+<p>
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=rust,ts,js,py,cpp,dart,react,html,css,linux,cloudflare,git&perline=6&theme=dark" alt="Tech Stack Icons" />
+</a>
+</p>
 
-## GitHub Activity & Stats
+<p>
+<img src="https://img.shields.io/badge/ALGORAND-090d16?style=for-the-badge&logo=algorand&logoColor=22d3ee" alt="Algorand" />
+<img src="https://img.shields.io/badge/SOLANA-090d16?style=for-the-badge&logo=solana&logoColor=a855f7" alt="Solana" />
+<img src="https://img.shields.io/badge/SMART_CONTRACTS-090d16?style=for-the-badge&logo=ethereum&logoColor=22d3ee" alt="Smart Contracts" />
+<img src="https://img.shields.io/badge/TELEGRAM_BOTS-090d16?style=for-the-badge&logo=telegram&logoColor=a855f7" alt="Telegram Bots" />
+</p>
 
-&lt;div align=&quot;center&quot;&gt;
+</div>
 
-&lt;p&gt;
-  &lt;img height=&quot;175&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=Genith-Utkarsh&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=818cf8&amp;icon_color=6366f1&amp;text_color=c7d2fe&quot; alt=&quot;Utkarsh&#39;s GitHub Stats&quot; /&gt;
-  &lt;img height=&quot;175&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=Genith-Utkarsh&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=818cf8&amp;text_color=c7d2fe&quot; alt=&quot;Top Languages&quot; /&gt;
-&lt;/p&gt;
+<!-- PINNED REPO CARDS IN 2-COLUMN GRID -->
+<div align="center">
 
-&lt;p&gt;
-  &lt;img src=&quot;https://streak-stats.demolab.com/?user=Genith-Utkarsh&amp;theme=tokyonight&amp;hide_border=true&amp;background=0d1117&amp;ring=6366f1&amp;fire=818cf8&amp;currStreakLabel=818cf8&amp;sideLabels=c7d2fe&amp;dates=94a3b8&quot; alt=&quot;GitHub Streak&quot; /&gt;
-&lt;/p&gt;
+### `[ DUNGEON CLEARS // FEATURED BUILDS ]`
 
-&lt;p&gt;
-  &lt;img width=&quot;100%&quot; src=&quot;https://github-readme-activity-graph.vercel.app/graph?username=Genith-Utkarsh&amp;theme=tokyo-night&amp;bg_color=0d1117&amp;color=c7d2fe&amp;line=6366f1&amp;point=818cf8&amp;area=true&amp;hide_border=true&quot; alt=&quot;Contribution Activity Graph&quot; /&gt;
-&lt;/p&gt;
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/Genith-Utkarsh/AlgoConnect">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Genith-Utkarsh&repo=AlgoConnect&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="AlgoConnect" />
+</a>
+</td>
+<td width="50%">
+<a href="https://github.com/Genith-Utkarsh/web3-escrow-protocol">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Genith-Utkarsh&repo=web3-escrow-protocol&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="web3-escrow-protocol" />
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/Genith-Utkarsh/Rust">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Genith-Utkarsh&repo=Rust&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="Rust" />
+</a>
+</td>
+<td width="50%">
+<a href="https://github.com/Genith-Utkarsh/Copico">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Genith-Utkarsh&repo=Copico&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="Copico" />
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<a href="https://github.com/Genith-Utkarsh/Bug-Host-Scanner">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Genith-Utkarsh&repo=Bug-Host-Scanner&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="Bug-Host-Scanner" />
+</a>
+</td>
+<td width="50%">
+<a href="https://github.com/Genith-Utkarsh/TgFileToLinkBot">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=Genith-Utkarsh&repo=TgFileToLinkBot&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&icon_color=a855f7&text_color=cbd5e1" alt="TgFileToLinkBot" />
+</a>
+</td>
+</tr>
+</table>
 
-&lt;!-- Footer Wave --&gt;
-&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:6366f1,50:312e81,100:0d1117&amp;height=110&amp;section=footer&quot; width=&quot;100%&quot; alt=&quot;Footer Wave&quot; /&gt;
+<details>
+<summary><b>+ More Shipped Projects (Pigget, Solana_hunter, reSize, SSH_WS_FOR_LINUX)</b></summary>
+<br />
 
-&lt;/div&gt;
+| Repository | Focus | Language | 
+| ----- | ----- | ----- | 
+| [**Pigget**](https://www.google.com/search?q=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Dhttps%253A%252F%252Fgithub.com%252FGenith-Utkarsh%252FPigget) | Minimalist personal budgeting & expense tracker | `TypeScript` | 
+| [**Solana_hunter**](https://www.google.com/search?q=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Dhttps%253A%252F%252Fgithub.com%252FGenith-Utkarsh%252FSolana_hunter) | Interactive roadmap website for Solana builders | `JavaScript` | 
+| [**reSize**](https://www.google.com/search?q=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Dhttps%253A%252F%252Fgithub.com%252FGenith-Utkarsh%252FreSize) | Video resize browser extension for the web | `JavaScript` | 
+| [**SSH_WS_FOR_LINUX**](https://www.google.com/search?q=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Dhttps%253A%252F%252Fgithub.com%252FGenith-Utkarsh%252FSSH_WS_FOR_LINUX) | SSH over WebSocket tooling for Linux | `Python` | 
+| [**Cloudflared-Tunnel-**](https://www.google.com/search?q=https%3A%2F%2Fwww.google.com%2Fsearch%3Fq%3Dhttps%253A%252F%252Fgithub.com%252FGenith-Utkarsh%252FCloudflared-Tunnel-) | Cloudflare tunnel automation utility | `JavaScript` | 
 
+</details>
+
+</div>
+
+<!-- TROPHIES + TOP LANGUAGES + ACTIVITY GRAPH -->
+<div align="center">
+
+### `[ ACHIEVEMENTS & TELEMETRY ]`
+
+<p>
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+<img src="https://github-profile-trophy.vercel.app/?username=Genith-Utkarsh&theme=radical&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
+</a>
+</p>
+
+<p>
+<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Genith-Utkarsh&layout=donut&theme=synthwave&hide_border=true&bg_color=090d16&title_color=22d3ee&text_color=e2e8f0" alt="Top Languages Donut" />
+</p>
+
+<p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Genith-Utkarsh&bg_color=090d16&color=22d3ee&line=a855f7&point=22d3ee&area=true&area_color=7c3aed&hide_border=true&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" />
+</p>
+
+<!-- FOOTER WAVE -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,35:7c3aed,70:3b0764,100:090d16&height=120&section=footer&text=ARISE%20%E2%80%A2%20KEEP%20SHIPPING&fontSize=20&fontColor=22d3ee&fontAlignY=68" width="100%" alt="Footer Wave" />
+
+</div>
