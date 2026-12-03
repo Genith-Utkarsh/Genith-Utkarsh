@@ -1,59 +1,153 @@
-<div align="center"><!-- DARK SHADOW MONARCH HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030308,40:2e1065,75:6d28d9,100:0284c7&height=230&section=header&text=UTKARSH&fontSize=76&fontColor=ffffff&fontAlignY=35&desc=SHADOW%20MONARCH%20%20//%20%20SOLO%20LEVELING%20%20//%20%20ONCHAIN&descAlignY=62&descSize=15&animation=twinkling" width="100%" alt="Utkarsh Shadow Monarch Header" /><!-- SOLO LEVELING "ARISE" HERO GIF -->
-<img src="https://media.giphy.com/media/Vbu9Ud0Z6ibwjxTZYQ/giphy.gif" width="520" alt="Solo Leveling Arise" /><br /><br /><!-- ANIMATED SYSTEM TERMINAL -->
+<div align="center">
+
+<!-- ========================================================================= -->
+<!--  GENITH-UTKARSH // SHADOW SHELL v2.0 (LINUX TERMINAL x SOLO LEVELING)     -->
+<!--  Tip: Upload the custom banner PNG to ./assets/banner.png and swap src!   -->
+<!-- ========================================================================= -->
+
+<img src="https://i.imgur.com/ZxMjq4t.png" width="100%" alt="Solo Leveling Shadow Monarch Banner" />
+
+<br />
+
 <a href="https://github.com/Genith-Utkarsh">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=%5B+!+SYSTEM+%5D+Welcome%2C+Player+Utkarsh.;%5B+!+COMMAND+%5D+ARISE+%E2%80%94+Shadow+Extraction+Active;%5B+!+QUEST+%5D+Daily+Rust+Proof-of-Work+in+progress...;%5B+!+REALM+%5D+Shipping+Onchain+Protocols+%26+Systems+Tools" alt="Solo Leveling System Terminal" />
-</a><br /><!-- DARK NEON ACTION BADGES -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2400&pause=800&color=38BDF8&background=05050A&center=true&vCenter=true&width=820&height=55&lines=utkarsh%40onchain%3A~%24+sudo+./arise.sh+--mode%3Dshadow-monarch;%5B+OK+%5D+Mounted+%2Fdev%2Frust+%E2%80%94+Daily+Proof-of-Work+active;%5B+OK+%5D+Connected+to+Algorand+%26+Solana+RPC+nodes;%5B+SYSTEM+%5D+Welcome+to+Genith-Utkarsh's+root+shell." alt="Linux Shell Boot Sequence" />
+</a>
+
 <p>
 <a href="https://github.com/Genith-Utkarsh">
-<img src="https://img.shields.io/github/followers/Genith-Utkarsh?style=for-the-badge&logo=github&logoColor=38bdf8&label=SHADOW_ARMY&labelColor=030308&color=5b21b6" alt="Followers" />
+<img src="https://img.shields.io/github/followers/Genith-Utkarsh?style=flat-square&logo=gnubash&logoColor=22c55e&label=root%40followers&labelColor=05050a&color=7c3aed" alt="Followers" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=Genith-Utkarsh&label=HUNTERS_ENTERED&color=0284c7&style=for-the-badge&base=100" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Genith-Utkarsh&label=ssh+sessions&color=0284c7&style=flat-square&base=100" alt="SSH Sessions" />
 <a href="https://x.com/[your-x-handle]">
-<img src="https://img.shields.io/badge/X-SUMMON-030308?style=for-the-badge&logo=x&logoColor=38bdf8&color=1e1b4b" alt="X" />
+<img src="https://img.shields.io/badge/ssh_x-[your--x--handle]-05050a?style=flat-square&logo=x&logoColor=38bdf8&labelColor=0f172a" alt="X" />
 </a>
 <a href="https://linkedin.com/in/[your-linkedin-handle]">
-<img src="https://img.shields.io/badge/LINKEDIN-GUILD-030308?style=for-the-badge&logo=linkedin&logoColor=38bdf8&color=1e1b4b" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/ssh_in-linkedin-05050a?style=flat-square&logo=linkedin&logoColor=38bdf8&labelColor=0f172a" alt="LinkedIn" />
 </a>
 <a href="mailto:[your-email@example.com]">
-<img src="https://img.shields.io/badge/EMAIL-PING-030308?style=for-the-badge&logo=gmail&logoColor=38bdf8&color=1e1b4b" alt="Email" />
+<img src="https://img.shields.io/badge/mail-ping_root-05050a?style=flat-square&logo=gmail&logoColor=a855f7&labelColor=0f172a" alt="Email" />
 </a>
-</p><br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030308,25:4c1d95,50:38bdf8,75:4c1d95,100:030308&height=3" width="100%" alt="Neon Divider" /><h2><code>[ ! SYSTEM NOTIFICATION // STATUS WINDOW ]</code></h2></div><img align="right" src="https://media.tenor.com/lA2s0WsYhQEAAAAM/sung-jin-woo.gif" width="250" alt="Sung Jin-Woo Shadow Aura" />╔══════════════════════════════════════════════════════╗
-║              [ SYSTEM // PLAYER STATUS ]             ║
-╠══════════════════════════════════════════════════════╣
-║  PLAYER : UTKARSH (@Genith-Utkarsh)                  ║
-║  CLASS  : SHADOW ARCHITECT  |  REALM : ONCHAIN       ║
-║  TITLE  : SOLO LEVELING     |  RANK  : S-RANK        ║
-╠══════════════════════════════════════════════════════╣
-║  RUST & SYSTEMS   [█████████░]  90%  // DAILY POW    ║
-║  WEB3 & ONCHAIN   [█████████░]  90%  // ALGO + SOL   ║
-║  REACT & TS       [████████░░]  85%  // FULL-STACK   ║
-║  NETWORK TOOLS    [████████░░]  80%  // C++ / PY     ║
-╠══════════════════════════════════════════════════════╣
-║  ACTIVE QUEST : The Rust Programming Language        ║
-║  CERTIFIED    : INSEAD Blockchain in FinServ         ║
-╚══════════════════════════════════════════════════════╝
-<br clear="both" /><div align="center"><br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030308,25:0284c7,50:7c3aed,75:0284c7,100:030308&height=3" width="100%" alt="Neon Divider" /><h2><code>[ SHADOW ARSENAL // EXTRACTED SKILLS ]</code></h2><p>
+</p>
+
+</div>
+
+┌──(utkarsh㉿onchain)-[~]
+
+└─$ fastfetch --theme=solo-leveling
+
+<img align="right" src="https://media.tenor.com/lA2s0WsYhQEAAAAM/sung-jin-woo.gif" width="245" alt="Sung Jin-Woo Shadow Aura" />
+
+utkarsh@onchain
+──────────────────────────────────────────────
+OS       : Arch Linux x86_64 (Onchain Rolling)
+Host     : Genith-Utkarsh // Shadow Architect
+Kernel   : rustc-daily-pow-2026.12
+Shell    : zsh 5.9 (oh-my-shadow)
+WM       : Solo Leveling [S-Rank Tiling]
+Focus    : Rust · Web3 Protocols · Full-Stack
+Chains   : Algorand (ARC-56) · Solana
+Cert     : INSEAD Blockchain in FinServ
+Status   : 🟢 Shipping daily in public
+──────────────────────────────────────────────
+CPU/RUST : [██████████░░] 85%  // The Rust Book
+WEB3/DEV : [██████████░░] 90%  // Smart Contracts
+REACT/TS : [█████████░░░] 80%  // Frontend & Apps
+NET/SEC  : [█████████░░░] 80%  // C++ & Python
+
+
+<br clear="both" />
+
+┌──(utkarsh㉿onchain)-[~/arsenal]
+
+└─$ tree -L 2 --dirsfirst
+
+~/arsenal/
+├── languages/
+│   ├── rust.rs          # Daily proof-of-work & systems programming
+│   ├── typescript.ts    # Web3 protocols, dApps & full-stack apps
+│   ├── javascript.js    # Browser extensions, AI tools & web utilities
+│   ├── python.py        # Telegram bots & SSH/WS networking tools
+│   ├── cpp.cpp          # High-speed network & bug host scanners
+│   └── dart.dart        # Cross-platform experiments
+├── onchain/
+│   ├── algorand/        # ARC-56 smart contracts & AlgoConnect
+│   └── solana/          # Builder tooling & ecosystem roadmaps
+└── infra/
+    ├── react            # Component architecture & modern UI
+    ├── linux            # Daily driver, SSH & WebSocket tunnels
+    └── cloudflare       # Edge tunneling & deployment
+
+
+<div align="center">
 <a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=rust,ts,js,py,cpp,dart,react,html,css,linux,cloudflare,git&perline=6&theme=dark" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=rust,ts,js,py,cpp,dart,react,html,css,linux,cloudflare,git&perline=12&theme=dark" alt="Arsenal Icons" />
 </a>
-</p><p>
-<img src="https://img.shields.io/badge/MONARCH-RUST_%26_SYSTEMS-030308?style=for-the-badge&logo=rust&logoColor=DEA584&labelColor=2e1065" alt="Rust" />
-<img src="https://img.shields.io/badge/S--RANK-ALGORAND_%2F_ARC--56-030308?style=for-the-badge&logo=algorand&logoColor=38bdf8&labelColor=2e1065" alt="Algorand" />
-<img src="https://img.shields.io/badge/S--RANK-SOLANA_WEB3-030308?style=for-the-badge&logo=solana&logoColor=a855f7&labelColor=2e1065" alt="Solana" />
-<img src="https://img.shields.io/badge/A--RANK-REACT_%2B_TYPESCRIPT-030308?style=for-the-badge&logo=react&logoColor=38bdf8&labelColor=1e1b4b" alt="React" />
-<img src="https://img.shields.io/badge/A--RANK-NETWORK_%26_BOTS-030308?style=for-the-badge&logo=linux&logoColor=a855f7&labelColor=1e1b4b" alt="Networking" />
-</p><br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030308,25:4c1d95,50:38bdf8,75:4c1d95,100:030308&height=3" width="100%" alt="Neon Divider" /><h2><code>[ S-RANK DUNGEON CLEARS // SHADOW ARMY ]</code></h2></div>RankDungeon / BuildRaid SummaryWeaponryGateSAlgoConnectUPI-style financial super-app built for the Algorand blockchainTypeScript AlgorandEnterSweb3-escrow-protocolDecentralized escrow protocol engineered for trustless onchain settlementTypeScript Web3EnterSRustDaily proof-of-work Rust systems training & exercisesRustEnterACopicoAlt + C productivity tool with AI integration for instant answersJavaScript AIEnterABug-Host-ScannerHigh-speed C++ network scanner for testing bug hostsC++EnterATgFileToLinkBotTelegram bot generating direct streaming & download linksPythonEnter<div align="center"><details>
-<summary><code>[ + SUMMON FULL SHADOW INVENTORY // MORE REPOS ]</code></summary>
-<br />RepositoryQuest SummaryWeaponPiggetMinimalist personal budgeting & expense trackerTypeScriptSolana_hunterInteractive roadmap website for Solana buildersJavaScriptreSizeVideo resize browser extension for the webJavaScriptSSH_WS_FOR_LINUXSSH over WebSocket tooling for LinuxPythonCloudflared-Tunnel-Cloudflare tunnel automation utilityJavaScript</details><br />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030308,25:0284c7,50:7c3aed,75:0284c7,100:030308&height=3" width="100%" alt="Neon Divider" /><h2><code>[ MONARCH TELEMETRY // STREAK ]</code></h2><p>
-<img src="https://img.shields.io/badge/DUNGEONS_CLEARED-24_REPOS-030308?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=2e1065" alt="Public Repos" />
-<img src="https://img.shields.io/github/last-commit/Genith-Utkarsh/Rust?style=for-the-badge&logo=rust&logoColor=DEA584&label=LAST_RUST_RAID&labelColor=030308&color=5b21b6" alt="Latest Rust Commit" />
-</p><p>
-<img src="https://streak-stats.demolab.com/?user=Genith-Utkarsh&theme=tokyonight&hide_border=true&background=030308&ring=7c3aed&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=e2e8f0&dates=64748b&stroke=2e1065" alt="GitHub Streak" />
-</p><br /><!-- CLOSING SOLO LEVELING GIF -->
-<img src="https://media.giphy.com/media/adMGwmv9LU56SFAOmh/giphy.gif" width="440" alt="Solo Leveling Shadow Monarch" /><!-- DARK SHADOW MONARCH FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,25:6d28d9,60:2e1065,100:030308&height=130&section=footer&text=ARISE%20%E2%80%A2%20GENITH-UTKARSH&fontSize=22&fontColor=38bdf8&fontAlignY=68" width="100%" alt="Footer Wave" /></div>
+</div>
+
+┌──(utkarsh㉿onchain)-[~/dungeons]
+
+└─$ ls -lh --sort=rank ./cleared/
+
+RANK     PERMISSIONS   STACK            REPOSITORY                 DESCRIPTION
+──────   ───────────   ──────────────   ────────────────────────   ──────────────────────────────────────────────────────
+[S]      rwxr-xr-x     TS / Algorand    AlgoConnect/               UPI-style financial super-app on Algorand
+[S]      rwxr-xr-x     TS / Web3        web3-escrow-protocol/      Decentralized escrow protocol for onchain settlement
+[S]      rwxr-xr-x     Rust             Rust/                      Daily proof-of-work Rust learning & systems grind
+[A]      rwxr-xr-x     JS / AI          Copico/                    Alt+C alternative with AI integration for fast answers
+[A]      rwxr-xr-x     C++ / Net        Bug-Host-Scanner/          High-speed C++ network & bug host scanner
+[A]      rwxr-xr-x     Python / TG      TgFileToLinkBot/           Telegram bot for direct file streaming & download links
+
+
+<div align="center">
+<p>
+<a href="https://github.com/Genith-Utkarsh/AlgoConnect"><img src="https://img.shields.io/badge/cd_AlgoConnect-05050a?style=flat-square&logo=algorand&logoColor=38bdf8&color=4c1d95" alt="AlgoConnect" /></a>
+<a href="https://github.com/Genith-Utkarsh/web3-escrow-protocol"><img src="https://img.shields.io/badge/cd_web3--escrow-05050a?style=flat-square&logo=ethereum&logoColor=a855f7&color=4c1d95" alt="web3-escrow-protocol" /></a>
+<a href="https://github.com/Genith-Utkarsh/Rust"><img src="https://img.shields.io/badge/cd_Rust-05050a?style=flat-square&logo=rust&logoColor=DEA584&color=4c1d95" alt="Rust" /></a>
+<a href="https://github.com/Genith-Utkarsh/Copico"><img src="https://img.shields.io/badge/cd_Copico-05050a?style=flat-square&logo=javascript&logoColor=F7DF1E&color=0369a1" alt="Copico" /></a>
+<a href="https://github.com/Genith-Utkarsh/Bug-Host-Scanner"><img src="https://img.shields.io/badge/cd_Bug--Host--Scanner-05050a?style=flat-square&logo=cplusplus&logoColor=38bdf8&color=0369a1" alt="Bug-Host-Scanner" /></a>
+<a href="https://github.com/Genith-Utkarsh/TgFileToLinkBot"><img src="https://img.shields.io/badge/cd_TgFileToLinkBot-05050a?style=flat-square&logo=python&logoColor=38bdf8&color=0369a1" alt="TgFileToLinkBot" /></a>
+</p>
+
+<details>
+<summary><code>utkarsh@onchain:~/dungeons$ ls -a ./shadow_archive/</code></summary>
+<br />
+
+Pigget (TypeScript) — Minimalist personal budgeting & expense tracker
+
+Solana_hunter (JavaScript) — Interactive roadmap website for Solana builders
+
+reSize (JavaScript) — Video resize browser extension for the web
+
+SSH_WS_FOR_LINUX (Python) — SSH over WebSocket tooling for Linux
+
+Cloudflared-Tunnel- (JavaScript) — Cloudflare tunnel automation utility
+
+</details>
+</div>
+
+┌──(utkarsh㉿onchain)-[~]
+
+└─$ ./telemetry.sh --live
+
+<div align="center">
+
+<p>
+<img src="https://img.shields.io/badge/REPOS_SHIPPED-24-05050a?style=flat-square&logo=github&logoColor=22c55e&labelColor=0f172a" alt="Repos Shipped" />
+<img src="https://img.shields.io/github/last-commit/Genith-Utkarsh/Rust?style=flat-square&logo=rust&logoColor=DEA584&label=LAST_RUST_COMMIT&labelColor=0f172a&color=7c3aed" alt="Last Rust Commit" />
+<img src="https://img.shields.io/badge/UPTIME-SOLO_LEVELING-05050a?style=flat-square&logo=linux&logoColor=38bdf8&labelColor=0f172a" alt="Uptime" />
+</p>
+
+<p>
+<img src="https://streak-stats.demolab.com/?user=Genith-Utkarsh&theme=tokyonight&hide_border=true&background=05050a&ring=7c3aed&fire=38bdf8&currStreakLabel=22c55e&sideLabels=e2e8f0&dates=64748b&stroke=1e1b4b" alt="GitHub Streak" />
+</p>
+
+<br />
+
+<img src="https://media.giphy.com/media/Vbu9Ud0Z6ibwjxTZYQ/giphy.gif" width="460" alt="Solo Leveling Arise" />
+
+<br /><br />
+
+utkarsh@onchain:~$ echo "ARISE // KEEP SHIPPING" && exit 0
+
+
+</div>
