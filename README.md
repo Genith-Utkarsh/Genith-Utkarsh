@@ -1,9 +1,6 @@
 <div align="center">
 
 <!-- HERO: ASTA BLACK DIVIDER -->
-<img src="https://media.giphy.com/media/5k1ZVQIkpPFXuV0ev6/giphy.gif" width="580" alt="Black Clover Asta Anti-Magic" />
-
-<br /><br />
 
 <!-- TYPING HEADER -->
 <a href="https://github.com/Genith-Utkarsh">
@@ -15,8 +12,8 @@
 <a href="https://github.com/Genith-Utkarsh"><img src="https://img.shields.io/github/followers/Genith-Utkarsh?style=flat-square&logo=github&logoColor=f4f4f5&label=followers&labelColor=09090b&color=27272a" alt="Followers" /></a>
 <img src="https://komarev.com/ghpvc/?username=Genith-Utkarsh&label=views&color=27272a&style=flat-square&base=100" alt="Views" />
 <img src="https://img.shields.io/github/last-commit/Genith-Utkarsh/Rust?style=flat-square&logo=rust&logoColor=f4f4f5&label=rust&labelColor=09090b&color=27272a" alt="Last Rust Commit" />
-<a href="https://x.com/[your-x-handle]"><img src="https://img.shields.io/badge/x-09090b?style=flat-square&logo=x&logoColor=f4f4f5" alt="X" /></a>
-<a href="https://linkedin.com/in/[your-linkedin-handle]"><img src="https://img.shields.io/badge/linkedin-09090b?style=flat-square&logo=linkedin&logoColor=f4f4f5" alt="LinkedIn" /></a>
+<a href="https://x.com/0xSecre"><img src="https://img.shields.io/badge/x-09090b?style=flat-square&logo=x&logoColor=f4f4f5" alt="X" /></a>
+<a href="https://linkedin.com/in/utkarsh-buva"><img src="https://img.shields.io/badge/linkedin-09090b?style=flat-square&logo=linkedin&logoColor=f4f4f5" alt="LinkedIn" /></a>
 <a href="mailto:[your-email@example.com]"><img src="https://img.shields.io/badge/email-09090b?style=flat-square&logo=gmail&logoColor=f4f4f5" alt="Email" /></a>
 </p>
 
